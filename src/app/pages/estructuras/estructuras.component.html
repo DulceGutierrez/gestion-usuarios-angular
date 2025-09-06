@@ -1,0 +1,14 @@
+<h2>Ejemplo ngIf</h2>
+<p *ngIf="mostrar">Este texto se muestra con *ngIf</p>
+
+<h2>Ejemplo ngFor</h2>
+<ul>
+  <li *ngFor="let fruta of frutas">{{ fruta }}</li>
+</ul>
+
+<h2>Ejemplo ngSwitch</h2>
+<div [ngSwitch]="opcion">
+  <p *ngSwitchCase="1">Opción 1 seleccionada</p>
+  <p *ngSwitchCase="2">Opción 2 seleccionada</p>
+  <p *ngSwitchDefault>Opción por defecto</p>
+</div>

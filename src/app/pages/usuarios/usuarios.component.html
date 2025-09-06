@@ -1,0 +1,6 @@
+<h2>Lista de Usuarios</h2>
+<p *ngIf="cargando">Cargando...</p>
+<ul *ngIf="!cargando">
+  <li *ngFor="let u of usuarios">{{ u.name }} - {{ u.email }}</li>
+</ul>
+
